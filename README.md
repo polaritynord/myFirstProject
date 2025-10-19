@@ -1,0 +1,1 @@
+My first(?) project of Java following the 2025 course of Bro Code on YouTube. Wouldn't really publish this in my repository, but I gotta track my commit counts.
